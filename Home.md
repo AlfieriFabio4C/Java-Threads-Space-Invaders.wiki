@@ -17,3 +17,10 @@ Step1:
 Creiamo una classe intro che estende la classe Space. Inseriamo un metodo chiamato disegna(),
 all'interno ci disegniamo due stringhe con il metodo drawString() ma prima ancora dobbiamo settare
 il colore e il Font delle scritte che vogliamo inserire.
+
+Nel main() creiamo un oggetto di tipo intro.
+
+
+Step2:
+
+Possiamo migliorare l'esecuzione del programma della scritta SpaceInvaders:
