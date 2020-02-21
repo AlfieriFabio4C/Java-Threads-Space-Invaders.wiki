@@ -24,3 +24,9 @@ Nel main() creiamo un oggetto di tipo intro.
 Step2:
 
 Possiamo migliorare l'esecuzione del programma della scritta SpaceInvaders:
+
+Se creiamo un metodo run() nella classe intro() e richiamiamo il metodo repaint()
+che esegue il metodo update(), che di default chiama il metodo paint() cancellando
+l'immagine precedente. Tutto questo in un for loop, dove i viene decrementata di 1 ogni volta.
+Alle scritte che abbiamo messo nello step precedente, aggiungiamo alla posizione x e y, il valore della i.
+Così 
