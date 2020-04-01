@@ -12,7 +12,7 @@ Si crea una classe dove dobbiamo mettere lo spazio, uno sfondo un immagine di ba
 Estendiamo la classe Canvas che ci permette di disegnare, come se fosse una tela (Canvas = tela).
 
 
-Step1:
+Step 1:
 
 Creiamo una classe intro che estende la classe Space. Inseriamo un metodo chiamato disegna(),
 all'interno ci disegniamo due stringhe con il metodo drawString() ma prima ancora dobbiamo settare
@@ -21,7 +21,7 @@ il colore e il Font delle scritte che vogliamo inserire.
 Nel main() creiamo un oggetto di tipo intro.
 
 
-Step2:
+Step 2:
 
 Possiamo migliorare l'esecuzione del programma della scritta SpaceInvaders:
 
@@ -29,4 +29,12 @@ Se creiamo un metodo run() nella classe intro() e richiamiamo il metodo repaint(
 che esegue il metodo update(), che di default chiama il metodo paint() cancellando
 l'immagine precedente. Tutto questo in un for loop, dove i viene decrementata di 1 ogni volta.
 Alle scritte che abbiamo messo nello step precedente, aggiungiamo alla posizione x e y, il valore della i.
-Così 
+Così avremo un effetto speciale dove la scritta si rimpicciolisce, fino a quando non si ferma al centro dello schermo.
+
+Step 3:
+
+Ora avremo un problema di sincronizzazione tra l'operazione di formazione dell'immagine e e la formazione della immagine da visualizzare nel canvas. 
+Per risolvere questo problema, si costruisce un canvas su cui costruire la nuova immagine, e uno da visualizzare sullo schermo. 
+Una volta che la nuova immagine viene completata, andremo a scambiare i due canvas, cosi' che la nuova immagine verrà visualizzata, mentre quella vecchia verrà cancellata per comporre l'immagine successiva.
+
+Nel metodo run() inseriremo uno strumento chiamato BufferStrategy che automaticamente fa questo per noi. strategy = getBufferStrategy(2); Il 2 indica il numero di buffer che necessitiamo.
