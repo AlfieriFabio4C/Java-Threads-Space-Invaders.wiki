@@ -38,3 +38,7 @@ Per risolvere questo problema, si costruisce un canvas su cui costruire la nuova
 Una volta che la nuova immagine viene completata, andremo a scambiare i due canvas, cosi' che la nuova immagine verrà visualizzata, mentre quella vecchia verrà cancellata per comporre l'immagine successiva.
 
 Nel metodo run() inseriremo uno strumento chiamato BufferStrategy che automaticamente fa questo per noi. strategy = getBufferStrategy(2); Il 2 indica il numero di buffer che necessitiamo.
+Il metodo disegna() richiediamo il buffer su cui comporre la nuova immagine.
+E una volta finito di disegnare nel buffer g
+g.dispose() per rilasciare le risorse create per la composizione di questa immagine.
+strategy.show() per visualizzare la nuova immagine su schermo.
