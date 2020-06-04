@@ -18,19 +18,24 @@ requestFocus(); per ricevere le notifiche quando la finestra è attiva
 
 
 La classe keyInputHandler() estenderà la classe keyAdapter() Abbiamo tre metodi che vengono implementati.
+
+
 public void keyPressed(KeyEvent e) { } per eseguire una azione quando un tasto è premuto, ma non ancora rilasciato.
-
 public void keyReleased(KeyEvent e) { } per eseguire una azione quando un tasto viene invece rilasciato.
-
 public void keyTyped(KeyEvent e) { } per eseguire una azione dopo che un tasto viene premuto e poi rilasciato.
 La variabile keyEvent e servirà a contenere le informazioni del tasto premuto.
+
+
 Esempio:
 if (e.getKeyCode() == KeyEvent.VK_RIGHT) {
     System.out.println("RIGHT");
     Space.rightPressed = true;
 }
 KeyEvent.VK_RIGHT e' una costante che rappresenta il tasto freccia destra.
+
 Space.rightPressed invece è una variabile che permette di vedere quando un tasto viene premuto dal codice. TRUE quando è premuto o FALSE quando è rilasciato.
+
+
 E per fare il movimento dell'astronave si aumenta e decresce il valore della Sx
 if(leftPressed) Sx -= 10;
         if(rightPressed) Sx += 10;
