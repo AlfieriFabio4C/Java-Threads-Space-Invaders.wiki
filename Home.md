@@ -46,3 +46,10 @@ g.dispose() per rilasciare le risorse create per la composizione di questa immag
 strategy.show() per visualizzare la nuova immagine su schermo.
 
 Richiamando di nuovo il metodo disegna() ci verrà fornito il buffer con l'immagine precedente.
+
+
+Classe punto:
+Questa classe servirà a creare le stelle. Ha solo due variabili, x e y che serviranno per la posizione randomica delle stelline. Un solo metodo setPoint() per settare i punti. 
+
+
+Tra gli attributi dell'Intro, inseriamo gli array delle stelle, dove inseriremo il numero massimo di stelle che metteremo nello space. Nel metodo del run() avremo un ciclo for con cui creeremo le stelline 1x1 di colore grigio.
