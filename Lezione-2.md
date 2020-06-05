@@ -1,5 +1,6 @@
 Dobbiamo rappresentare la navicella e gli alieni con una immagine per farlo dobbiamo caricarle in una cartella (possibilmente del progetto) per poterle poi implementare nella classe space() nel metodo imageCanvas con il codice:
 alien = ImageIO.read(new File("/root/NetBeansProjects/spaceInvaders/alien.png"));
+
 Nel metodo disegna() si aggiungerà al canvas le due immagini.
 g.drawImage(ship, Sx, 400, 160, 140, null);
 Sx è la posizione della nave sull'asse x, 400 è posizione sull'asse y, poi ci sono la larghezza e l'altezza.
