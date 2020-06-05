@@ -7,9 +7,11 @@ Sx è la posizione della nave sull'asse x, 400 è posizione sull'asse y, poi ci 
 
 
 Per realizzare una vera invasione aliena, avremo bisogno più di un alieno. Attraverso un for loop ne possiamo realizzare più di uno.
+
 for (int k = 0; k < 400; k += 40) { //qui si decide quanti alieni posizionare
 g.drawImage(alien, n * 4 + k, H, 50, 50, null);
         }
+
 k è la distanza che c'è tra gli alieni, mentre n * 4 è la posizione del primo alieno, visto che gli alieni successivamente si muoveranno a destra e sinistra.
 
 
